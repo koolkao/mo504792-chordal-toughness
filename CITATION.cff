@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these graphs or this construction, please cite them as below."
+title: "Non-Hamiltonian chordal graphs with toughness exactly 3/2 (an answer to MathOverflow 504792)"
+authors:
+  - family-names: Kao
+    given-names: Ming-Chih
+    affiliation: Stanford University
+type: dataset
+version: 1.0.0
+date-released: 2026-11-27
+license: Apache-2.0
+repository-code: "https://github.com/koolkao/mo504792-chordal-toughness"
+keywords: [chordal graphs, toughness, Hamiltonian cycles, SAT, DRAT, MathOverflow]
+references:
+  - type: article
+    title: "Not every 2-tough graph is Hamiltonian"
+    authors: [{family-names: Bauer, given-names: D.}, {family-names: Broersma, given-names: H. J.}, {family-names: Veldman, given-names: H. J.}]
+    journal: "Discrete Applied Mathematics"
+    volume: 99
+    year: 2000
+    start: 317
+    end: 321
+    doi: 10.1016/S0166-218X(99)00141-9
+  - type: article
+    title: "Nonhamiltonian graphs with given toughness"
+    authors: [{family-names: Nikoghosyan, given-names: Zh. G.}]
+    year: 2012
+    identifiers: [{type: other, value: "arXiv:1208.5463"}]
+  - type: article
+    title: "Toughness in graphs -- a survey"
+    authors: [{family-names: Bauer, given-names: D.}, {family-names: Broersma, given-names: H.}, {family-names: Schmeichel, given-names: E.}]
+    journal: "Graphs and Combinatorics"
+    volume: 22
+    year: 2006
+    start: 1
+    end: 35
+    doi: 10.1007/s00373-006-0649-0

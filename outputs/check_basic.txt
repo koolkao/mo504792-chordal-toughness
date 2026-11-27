@@ -1,0 +1,25 @@
+G39
+  ok   data file equals the construction in graphs.py (labelled)
+  n = 39, edges = 195
+  ok   order and size (39, 195)
+  ok   connected
+  ok   not complete
+  ok   chordal (networkx.is_chordal)
+  ok   chordal (explicit perfect elimination ordering p, q, a, b, C, T)
+  ok   alpha(G) = 14 (expected 14)
+  ok   explicit cover by 14 cliques: alpha <= 14
+  ok   c(G - T) = 2, |T| = 3: ratio 3/2
+  ok   explicit Hamiltonian path (traceable)
+G34
+  ok   data file equals the construction in graphs.py (labelled)
+  n = 34, edges = 186
+  ok   order and size (34, 186)
+  ok   connected
+  ok   not complete
+  ok   chordal (networkx.is_chordal)
+  ok   chordal (explicit perfect elimination ordering p, q, a, b, C, T)
+  ok   alpha(G) = 12 (expected 12)
+  ok   explicit cover by 12 cliques: alpha <= 12
+  ok   c(G - T) = 2, |T| = 3: ratio 3/2
+  ok   explicit Hamiltonian path (traceable)
+ALL OK

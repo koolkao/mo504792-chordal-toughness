@@ -1,0 +1,8 @@
+n=6
+s=0 maxc=1
+s=1 maxc=1
+s=2 maxc=2
+s=3 maxc=3
+s=4 maxc=2
+s=5 maxc=1
+s=6 maxc=0

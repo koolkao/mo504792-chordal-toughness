@@ -1,0 +1,3 @@
+G39 39 vertices 195 edges
+G34 34 vertices 186 edges
+rebuilt data/G39.* and data/G34.* (g6, labels, edges): identical

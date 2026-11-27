@@ -1,0 +1,8 @@
+G39.g6: n=39 edges=195: NO Hamiltonian cycle (UNSAT after 4 rounds, 20 cuts, 28298 clauses)
+G34.g6: n=34 edges=186: NO Hamiltonian cycle (UNSAT after 4 rounds, 14 cuts, 21825 clauses)
+build/G39-ham.cnf: 28298 clauses valid for every Hamiltonian cycle (at-most-2: 27888, at-least-2: 390, cut: 20); variables = the 195 edges
+build/G34-ham.cnf: 21825 clauses valid for every Hamiltonian cycle (at-most-2: 21439, at-least-2: 372, cut: 14); variables = the 186 edges
+controls:
+K_4 v 2X_3: n=40 edges=234: HAMILTONIAN (cycle found after 6 rounds, checked: 2-regular, connected, spanning)
+K_2 v 1X_3: n=20 edges=79: HAMILTONIAN (cycle found after 5 rounds, checked: 2-regular, connected, spanning)
+K_1 v 1X_3: n=19 edges=60: NO Hamiltonian cycle (UNSAT after 5 rounds, 11 cuts, 1541 clauses)

@@ -1,0 +1,4 @@
+X2.edges: n=12: Hamiltonian path found and checked: a1 p1 u1 q1 b1 v1 u2 q2 b2 v2 a2 p2
+X2.edges: n=12: Hamiltonian path found and checked (3447 search nodes)
+X3.edges: n=18: NO Hamiltonian path (SAT, UNSAT)
+X3.edges: n=18: NO Hamiltonian path (exhaustive DFS, 2500056 search nodes)

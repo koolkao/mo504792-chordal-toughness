@@ -1,0 +1,20 @@
+n=18
+s=0 maxc=1
+s=1 maxc=1
+s=2 maxc=2
+s=3 maxc=3
+s=4 maxc=3
+s=5 maxc=4
+s=6 maxc=5
+s=7 maxc=5
+s=8 maxc=6
+s=9 maxc=7
+s=10 maxc=7
+s=11 maxc=7
+s=12 maxc=6
+s=13 maxc=5
+s=14 maxc=4
+s=15 maxc=3
+s=16 maxc=2
+s=17 maxc=1
+s=18 maxc=0

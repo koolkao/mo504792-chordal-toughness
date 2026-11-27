@@ -1,0 +1,14 @@
+n=12
+s=0 maxc=1
+s=1 maxc=1
+s=2 maxc=2
+s=3 maxc=3
+s=4 maxc=3
+s=5 maxc=4
+s=6 maxc=5
+s=7 maxc=5
+s=8 maxc=4
+s=9 maxc=3
+s=10 maxc=2
+s=11 maxc=1
+s=12 maxc=0

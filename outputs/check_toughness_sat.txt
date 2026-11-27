@@ -1,0 +1,34 @@
+G39: n=39, alpha=14
+  c= 2 |S|<= 2: UNSAT
+  c= 3 |S|<= 4: UNSAT
+  c= 4 |S|<= 5: UNSAT
+  c= 5 |S|<= 7: UNSAT
+  c= 6 |S|<= 8: UNSAT
+  c= 7 |S|<=10: UNSAT
+  c= 8 |S|<=11: UNSAT
+  c= 9 |S|<=13: UNSAT
+  c=10 |S|<=14: UNSAT
+  c=11 |S|<=16: UNSAT
+  c=12 |S|<=17: UNSAT
+  c=13 |S|<=19: UNSAT
+  c=14 |S|<=20: UNSAT
+G34: n=34, alpha=12
+  c= 2 |S|<= 2: UNSAT
+  c= 3 |S|<= 4: UNSAT
+  c= 4 |S|<= 5: UNSAT
+  c= 5 |S|<= 7: UNSAT
+  c= 6 |S|<= 8: UNSAT
+  c= 7 |S|<=10: UNSAT
+  c= 8 |S|<=11: UNSAT
+  c= 9 |S|<=13: UNSAT
+  c=10 |S|<=14: UNSAT
+  c=11 |S|<=16: UNSAT
+  c=12 |S|<=17: UNSAT
+controls
+  G39 c=2 |S|<=3: SAT, expected SAT (model: |S|=3, c(G-S)=2, checked)
+  K_2 v 2X_3 c=2 |S|<=2: SAT, expected SAT (model: |S|=2, c(G-S)=2, checked)
+  X_3 c=7 |S|<=10: SAT, expected SAT (model: |S|=9, c(G-S)=7, checked)
+  X_3 c=7 |S|<=9: SAT, expected SAT (model: |S|=9, c(G-S)=7, checked)
+  X_3 c=7 |S|<=8: UNSAT, expected UNSAT
+  X_3 c=8 |S|<=30: UNSAT, expected UNSAT
+ALL OK

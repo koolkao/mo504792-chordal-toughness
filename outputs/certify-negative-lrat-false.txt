@@ -1,0 +1,40 @@
+# certify.sh, 2026-11-27 19:02 UTC; user-supplied DRAT_TRIM=build/drat-trim/drat-trim LRAT_CHECK=/bin/false
+== G34 non-Hamiltonian
+1f12f327821314f5783fab84671c4319ed518880b488ac4472c0bc437fb69def certificates/G34-ham.cnf
+c6796e491ff6046d29f5651cc62660113cebd860277cb15a340984cf811d7b54 certificates/G34-ham.drat.xz
+certificates/G34-ham.cnf: 21825 clauses valid for every Hamiltonian cycle (at-most-2: 21439, at-least-2: 372, cut: 14); variables = the 186 edges
+G34-ham.cnf: drat-trim s VERIFIED
+FAIL: G34-ham.cnf: lrat-check
+== G39 non-Hamiltonian
+6ff85f1104db423c182777f634e6d563ab1295eac51f29e24b75b3411d46a52e certificates/G39-ham.cnf
+5a3cda162d5e3e427b4c5538d451546a3088f7d8a8f807792b85b4dc27bf1de5 certificates/G39-ham.drat.xz
+certificates/G39-ham.cnf: 28298 clauses valid for every Hamiltonian cycle (at-most-2: 27888, at-least-2: 390, cut: 20); variables = the 195 edges
+G39-ham.cnf: drat-trim s VERIFIED
+FAIL: G39-ham.cnf: lrat-check
+negative control: check_hamcut_cnf.py rejects G34-ham.cnf plus the non-cut clause '1 0' (ok)
+== toughness: 24 UNSAT formulas (G34 c = 2..12, G39 c = 2..14)
+G34-tough-c02.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c03.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c04.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c05.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c06.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c07.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c08.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c09.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c10.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c11.cnf: equals regenerated formula; drat-trim s VERIFIED
+G34-tough-c12.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c02.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c03.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c04.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c05.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c06.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c07.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c08.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c09.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c10.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c11.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c12.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c13.cnf: equals regenerated formula; drat-trim s VERIFIED
+G39-tough-c14.cnf: equals regenerated formula; drat-trim s VERIFIED
+RESULT: 2 check(s) FAILED

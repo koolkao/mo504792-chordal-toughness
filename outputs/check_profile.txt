@@ -1,0 +1,10 @@
+1. D_t(X_m) = t + m max(0, 2t - 3) for t = j/20, j = 1..80
+   X_1 (n = 6, all 2^6 subsets): ok
+   X_2 (n = 12, all 2^12 subsets): ok
+   X_3 (n = 18, all 2^18 subsets): ok
+   X_4 (n = 24, all 2^24 subsets): ok
+   X_5 (n = 30, all 2^30 subsets): ok
+2. tau >= 3/2 by combining exhaustive profiles (S contains T)
+   G39: min |S|/c(G - S) over all cutsets = 3/2 ok
+   G34: min |S|/c(G - S) over all cutsets = 3/2 ok
+ALL OK
