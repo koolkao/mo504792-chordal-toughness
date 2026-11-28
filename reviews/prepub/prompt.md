@@ -143,7 +143,7 @@ hash seed.
   317–321, doi:10.1016/S0166-218X(99)00141-9.
 - **Method context:** Zh. G. Nikoghosyan, *Nonhamiltonian graphs with given toughness*, arXiv:1208.5463.
 - **Tools:** CaDiCaL (A. Biere et al.), drat-trim and lrat-check (M. Heule et al.), networkx.
-- **Author:** Ming-Chih Kao (Stanford University). Developed with Claude (Anthropic). The author reviewed the work and
+- **Author:** Ming-Chih Kao. Developed with Claude (Anthropic). The author reviewed the work and
   takes responsibility for it.
 
 License: Apache-2.0 (code, text, data and certificates in this repository).
@@ -151,7 +151,7 @@ License: Apache-2.0 (code, text, data and certificates in this repository).
 ===== FILE NOTE.md =====
 # Non-Hamiltonian chordal graphs with toughness exactly 3/2
 
-Ming-Chih Kao (Stanford University), 27 November 2026. Version 1.0.
+Ming-Chih Kao, 27 November 2026. Version 1.0.
 
 An answer to MathOverflow question 504792, "Is there a chordal graph whose toughness is exactly 3/2 and which is
 non-Hamiltonian?" (Licheng Zhang, 9 December 2025, https://mathoverflow.net/questions/504792; only the title is
@@ -426,7 +426,7 @@ title: "Non-Hamiltonian chordal graphs with toughness exactly 3/2 (an answer to 
 authors:
   - family-names: Kao
     given-names: Ming-Chih
-    affiliation: Stanford University
+    orcid: "https://orcid.org/0000-0001-7274-9430"
 type: dataset
 version: 1.0.0
 date-released: 2026-11-27
@@ -464,7 +464,7 @@ references:
   "creators": [
     {
       "name": "Kao, Ming-Chih",
-      "affiliation": "Stanford University"
+      "orcid": "0000-0001-7274-9430"
     }
   ],
   "description": "MathOverflow question 504792 (Licheng Zhang, 2025) asks whether some chordal graph with toughness exactly 3/2 is non-Hamiltonian; the chordal family of Bauer, Broersma and Veldman (2000) has toughness values (l+3m)/(2m+1), never 3/2. We answer yes: K_3 joined to (X_5 plus K_1), on 34 vertices, and K_3 joined to two copies of X_3, on 39 vertices, are chordal, non-Hamiltonian and have toughness exactly 3/2, where X_m is the Bauer-Broersma-Veldman block. More generally, joining a clique to several copies of X_m gives a chordal non-Hamiltonian graph with toughness exactly t for every rational t in [3/2, 7/4). Bauer, Broersma and Veldman's own family already realises the rationals in (3/2, 7/4) with odd denominator (a consequence of their formula); the new values are t = 3/2 and the rationals in (3/2, 7/4) with even denominator, as far as we searched. Exact values below 3/2 are known in substance (Nikoghosyan, arXiv:1208.5463, Case 3, gives split, hence chordal, graphs) and are not claimed. The repository contains the note with full proofs, graph6 and edge-list data, and verification code: chordality, toughness (by SAT for every possible number of components, and independently by exhaustive enumeration of all 2^18 and 2^30 vertex subsets of the blocks), and non-Hamiltonicity (by SAT with subtour cuts). Every UNSAT result comes with a DRAT proof checked by drat-trim; the two non-Hamiltonicity proofs are also checked as LRAT by lrat-check, and an independent script checks that every clause of those formulas holds for every Hamiltonian cycle. There is no Lean formalisation in this release. Developed with Claude (Anthropic); automated referee reports are included.",

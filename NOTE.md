@@ -1,6 +1,6 @@
 # Non-Hamiltonian chordal graphs with toughness exactly 3/2
 
-Ming-Chih Kao (Stanford University), 27 November 2026. Version 1.0.
+Ming-Chih Kao, 27 November 2026. Version 1.0.
 
 An answer to MathOverflow question 504792, "Is there a chordal graph whose toughness is exactly 3/2 and which is
 non-Hamiltonian?" (Licheng Zhang, 9 December 2025, https://mathoverflow.net/questions/504792; only the title is

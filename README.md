@@ -125,7 +125,7 @@ hash seed.
   317–321, doi:10.1016/S0166-218X(99)00141-9.
 - **Method context:** Zh. G. Nikoghosyan, *Nonhamiltonian graphs with given toughness*, arXiv:1208.5463.
 - **Tools:** CaDiCaL (A. Biere et al.), drat-trim and lrat-check (M. Heule et al.), networkx.
-- **Author:** Ming-Chih Kao (Stanford University). Developed with Claude (Anthropic). The author reviewed the work and
+- **Author:** Ming-Chih Kao. Developed with Claude (Anthropic). The author reviewed the work and
   takes responsibility for it.
 
 License: Apache-2.0 (code, text, data and certificates in this repository).
