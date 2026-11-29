@@ -29,18 +29,27 @@ cut balance exact.
 
 **Novelty, as far as we searched** (NOTE.md §2 and §7):
 
-- **t = 3/2.** No earlier example or existence statement found. It cannot be a split graph (Kratsch–Lehel–Müller).
+- **t = 3/2.** We found no earlier explicit example. However, existence follows in a few lines from BBV's Theorem 6
+  (restated as Theorem 3.6 of Broersma's 2002 survey, Discrete Math. 251, p. 57). If H is a chordal nontraceable
+  graph with τ(H) ≥ 3/2, for instance BBV's G(M, p, q, 2, 7) with τ = 23/15 on 44 vertices, then K_3 ∨ (H ⊔ H) is
+  chordal and non-Hamiltonian with τ exactly 3/2 (NOTE.md Remark 9). We are grateful to GitHub user **555tery**, who
+  pointed out this argument in lefttosolve2/open-math-agents PR #103942 (29 November 2026). G39 has the same shape,
+  with blocks X_3 that satisfy only the weaker bound c(X_3 − S) ≤ 1 + 2|S|/3; this is why our examples are smaller
+  (34 and 39 vertices, against 91). Our contribution here is these explicit small examples, with complete proofs and
+  SAT certificates, not the existence statement. Such a graph cannot be a split graph (Kratsch–Lehel–Müller).
 - **(3/2, 7/4).** BBV's own family already realises every rational in this interval with **odd** denominator in
   lowest terms. That follows from their formula, though they do not say so (Remark 8, `code/bbv_values.py`). The values
-  BBV's family misses are those with **even** denominator (13/8, 17/10, …); for these we found no earlier chordal
-  non-Hamiltonian example.
+  BBV's family misses are those with **even** denominator (13/8, 17/10, …). The same argument with K_a joined to b
+  copies of such an H gives every rational in (0, 7/4) as the toughness of a chordal non-traceable graph (555tery,
+  ibid.; NOTE.md Remark 9). So the even-denominator values are not new in substance either. What is new is the
+  explicit block analysis (Lemma 5) and the certified small examples.
 - **Below 3/2.** Known in substance: Nikoghosyan's arXiv:1208.5463, Case 3, is a split graph and hence chordal, and
   t ≤ 1 is easy.
 - **t ≥ 7/4.** Not addressed. Kabela (2018) asked whether 7/4-tough chordal graphs are Hamiltonian; our search
   found no answer.
 
-Several relevant papers could not be read (listed in NOTE.md §7), so these novelty statements are bounded by that
-search.
+These statements are bounded by our search (NOTE.md §7). Version 1.0.1 corrects the novelty claims of v1.0.0; see
+[CHANGELOG.md](CHANGELOG.md).
 
 **No Lean.** This release has no Lean formalisation. The evidence is the paper proof plus the machine checks below.
 
@@ -110,6 +119,7 @@ hash seed.
 ## Files
 
 - `NOTE.md`: statement, construction, proofs, explicit edge lists, prior work.
+- `CHANGELOG.md`: what changed between releases.
 - `data/G34.*`, `data/G39.*`: graph6 (`.g6`), labelled edge lists (`.edges`), vertex order (`.labels`).
 - `code/`: the checks listed above, plus `run_all.sh` and `certify.sh`.
 - `certificates/`: the shipped CNF formulas (DIMACS) with xz-compressed binary DRAT proofs, for non-Hamiltonicity
@@ -123,6 +133,8 @@ hash seed.
 - **Question:** Licheng Zhang (MathOverflow 504792).
 - **Block and the (7/4 − ε) examples:** D. Bauer, H. J. Broersma, H. J. Veldman, *Discrete Appl. Math.* 99 (2000)
   317–321, doi:10.1016/S0166-218X(99)00141-9.
+- **Existence of t = 3/2 and of every rational in (0, 7/4) from BBV's Theorem 6 (Remark 9):** pointed out by GitHub
+  user 555tery (lefttosolve2/open-math-agents PR #103942), with thanks.
 - **Method context:** Zh. G. Nikoghosyan, *Nonhamiltonian graphs with given toughness*, arXiv:1208.5463.
 - **Tools:** CaDiCaL (A. Biere et al.), drat-trim and lrat-check (M. Heule et al.), networkx.
 - **Author:** Ming-Chih Kao. Developed with Claude (Anthropic). The author reviewed the work and

@@ -1,6 +1,6 @@
 # Non-Hamiltonian chordal graphs with toughness exactly 3/2
 
-Ming-Chih Kao, 27 November 2026. Version 1.0.
+Ming-Chih Kao, 27 November 2026. Version 1.0.1 (29 November 2026: corrected novelty claims, see Remark 9 and §7).
 
 An answer to MathOverflow question 504792, "Is there a chordal graph whose toughness is exactly 3/2 and which is
 non-Hamiltonian?" (Licheng Zhang, 9 December 2025, https://mathoverflow.net/questions/504792; only the title is
@@ -41,22 +41,26 @@ not even traceable (Remark 7).
 
 **What is new, and what is not.** See Section 7 for the sources.
 
-- *t = 3/2.* We know of no earlier chordal non-Hamiltonian graph with toughness exactly 3/2, and no statement that
-  one exists. Such a graph cannot be a split graph, since 3/2-tough split graphs are Hamiltonian [KLM, as cited in
-  BBS].
+- *t = 3/2.* We know of no earlier explicit chordal non-Hamiltonian graph with toughness exactly 3/2, and no
+  publication that states that one exists. Existence, however, follows in a few lines from [BBV, Theorem 6]
+  (= [Br02, Theorem 3.6]) by a join argument (Remark 9), as GitHub user 555tery pointed out after v1.0.0. Such a
+  graph cannot be a split graph, since 3/2-tough split graphs are Hamiltonian [KLM, Theorem 3.3].
 - *3/2 < t < 7/4.* BBV's family already realises every rational in this interval whose denominator in lowest
   terms is **odd** (Remark 8; this is a short computation from BBV's stated formula, which they do not draw). Their
   values (ℓ + 3m)/(2m + 1) always have odd denominators. So the values in (3/2, 7/4) that BBV's family misses are
-  the rationals with **even** denominator, such as 13/8, 17/10 and 19/12. For these we found no earlier chordal
-  non-Hamiltonian example. To reach them we join K_ℓ to several copies of one block (Section 6).
+  the rationals with **even** denominator, such as 13/8, 17/10 and 19/12. To reach them explicitly we join K_ℓ to
+  several copies of one block (Section 6). Remark 9 also gives them, so they are not new in substance.
 - *0 < t < 3/2.* The same construction works here too (Remark 6), but we claim nothing new. Exact toughness values
   in this range are known in substance. Nikoghosyan's construction for 1 < t < 3/2 [N, Case 3] produces a split
   graph, so it is chordal, though the paper does not say so. Split graphs also cover t ≤ 1 easily.
 - *t ≥ 7/4* is untouched. Kabela [K18, §4.3] asked in 2018 whether every 7/4-tough chordal graph is Hamiltonian,
   and our search found no answer to that question. BBV's examples approach 7/4 from below.
 
-The block X_m is BBV's, and the arguments in Sections 3 to 5 are elementary. The contribution is the exact value
-3/2, the even-denominator values, and complete proofs with machine checks of the two explicit examples.
+The block X_m is BBV's, and the arguments in Sections 3 to 5 are elementary. The contribution is two small explicit
+examples (34 and 39 vertices) with complete proofs and SAT certificates, and the explicit block analysis (Lemma 5).
+The existence of chordal non-Hamiltonian, indeed non-traceable, graphs of every rational toughness t ∈ (0, 7/4)
+follows from BBV's Theorem 6 by a short join argument (Remark 9). This was pointed out after v1.0.0 by GitHub user
+555tery, to whom we are grateful.
 
 ## 3. The block X_m (BBV)
 
@@ -215,6 +219,25 @@ non-Hamiltonicity range (their Remark 1). `code/bbv_values.py` finds and prints 
 with b ≤ 30. For example, 8/5 is the toughness of K_3 ∨ X_7. With k = 1 an even denominator is impossible. It is the
 k ≥ 2 copies that reach it.
 
+**Remark 9 (existence from BBV's Theorem 6; due to 555tery).** This argument was pointed out by GitHub user 555tery
+in lefttosolve2/open-math-agents PR #103942 (29 November 2026); we checked each step. [BBV, Theorem 6] (restated as
+[Br02, Theorem 3.6]) gives, for every ε > 0, a (7/4 − ε)-tough chordal nontraceable graph. For instance
+H = G(M, p, q, 2, 7) = K_2 ∨ X_7 has 44 vertices, τ(H) = 23/15 ≥ 3/2, and is nontraceable since m = 7 = 2ℓ + 3; this
+agrees with Lemma 5, D_{23/15}(X_7) = 23/15 + 7/15 = 2 = ℓ. Let G = K_3 ∨ (H ⊔ H), with clique T. Then G is chordal
+by (J1), and S = T leaves 2 components, so τ(G) ≤ 3/2. If c(G − S) ≥ 2 then T ⊆ S; write S_i = S ∩ V(H_i). Since
+τ(H) ≥ 3/2, c(H_i − S_i) ≤ max(1, 2|S_i|/3) ≤ 1 + 2|S_i|/3, so c(G − S) ≤ 2 + 2(|S| − 3)/3 = 2|S|/3, and τ(G) = 3/2.
+Since p(H) ≥ 2, Σ p = 4 > 3, so G is non-Hamiltonian by (J2). This gives a 91-vertex example.
+
+More generally, let t = a/b with 0 < t < 7/4, b ≥ 2, and scale (a, b) so that 2b > a + 1. Take a chordal nontraceable
+H with τ(H) ≥ t (from BBV's Theorem 6) and G = K_a ∨ (b copies of H). The same count gives
+c(G − S) ≤ b + (|S| − a)·b/a = |S|·b/a, with equality at S = T, so τ(G) = t; and Σ p ≥ 2b > a + 1, so G is
+non-traceable by (J2). Hence every rational in (0, 7/4) is the toughness of a chordal non-traceable graph.
+
+G39 = K_3 ∨ (X_3 ⊔ X_3) has the same shape. X_3 is nontraceable but has toughness only 1; it satisfies the weaker
+inequality c(X_3 − S) ≤ 1 + 2|S|/3 for every S (Lemma 5 at t = 3/2), which is all the argument uses. That is why our
+examples are smaller (34 and 39 vertices, against 91). Theorem 1 and Corollary 2 are thus explicit, certified
+instances of this argument rather than new existence results.
+
 ## 7. Prior work
 
 - [BBV] D. Bauer, H. J. Broersma, H. J. Veldman, Not every 2-tough graph is Hamiltonian, *Discrete Appl. Math.* 99
@@ -226,10 +249,15 @@ k ≥ 2 copies that reach it.
   Case 3 (1 < t < 3/2) graph is a split graph (see Section 2). Nikoghosyan also reaches exact values by joining a
   clique to blocks, which is the same method in spirit as Section 4. There he mixes two block types, while we take
   several copies of one block.
+- [Br02] H. J. Broersma, On some intriguing problems in hamiltonian graph theory—a survey, *Discrete Math.* 251
+  (2002) 47–69, doi:10.1016/S0012-365X(01)00325-9. Theorem 3.6 (p. 57) restates BBV's Theorem 6. Cited for this
+  purpose by 555tery (Remark 9).
+- [BKKV] D. Bauer, G. Y. Katona, D. Kratsch, H. J. Veldman, Chordality and 2-factors in tough graphs, *Discrete
+  Appl. Math.* 99 (2000) 323–329. Theorem 1.7 restates BBV's Theorem 6.
 - [BBS] D. Bauer, H. Broersma, E. Schmeichel, Toughness in graphs — a survey, *Graphs Combin.* 22 (2006) 1–35,
   doi:10.1007/s00373-006-0649-0. Kratsch's question; the split and chordal results (Theorems 45, 76–80).
 - [KLM] D. Kratsch, J. Lehel, H. Müller, Toughness, hamiltonicity and split graphs, *Discrete Math.* 150 (1996)
-  231–245. 3/2-tough split graphs are Hamiltonian. *We have not read this paper; we cite it as stated in [BBS].*
+  231–245. Theorem 3.3: every 3/2-tough split graph is Hamiltonian.
 - [Br] H. Broersma, How tough is toughness?, *Bull. EATCS* 117 (2015) 28–52. Asks whether 2-tough chordal graphs are
   Hamiltonian.
 - [KK] A. Kabela, T. Kaiser, 10-tough chordal graphs are Hamiltonian, *J. Combin. Theory Ser. B* 122 (2017)
@@ -241,10 +269,12 @@ k ≥ 2 copies that reach it.
 Kabela 2018 (thesis and Discrete Math. 342 (2019) 55–63), S. Shan (arXiv:2609.05414, arXiv:2611.12519) and Zhang et
 al. (arXiv:2404.15663). None of them states a chordal non-Hamiltonian graph with toughness exactly 3/2. None gives
 exact chordal values in [3/2, 7/4) other than those of BBV's formula. We also searched the MathOverflow thread (no answers or comments as of that
-date), Zenodo, GitHub and arXiv. We could not read Kratsch–Lehel–Müller (1996), Bauer–Katona–Kratsch–Veldman
-(Discrete Appl. Math. 99 (2000) 323–329), Chen–Jacobson–Kézdy–Lehel (Networks 31 (1998) 29–38),
-Broersma–Xiong–Yoshimoto (Discrete Math. 307 (2007) 832–838), Böhme–Harant–Tkáč (J. Graph Theory 32 (1999)
-405–410) or Chvátal (Discrete Math. 5 (1973) 215–228, known to us only through the surveys). Any of them could contain relevant examples, so the novelty claims hold only as far as we searched.
+date), Zenodo, GitHub and arXiv. On 29 November 2026, for v1.0.1, we also read Broersma 2002, Kratsch–Lehel–Müller
+(1996), Bauer–Katona–Kratsch–Veldman (2000), Chen–Jacobson–Kézdy–Lehel (Networks 31 (1998) 29–38) and
+Böhme–Harant–Tkáč (J. Graph Theory 32 (1999) 405–410); none contains a chordal non-Hamiltonian graph with toughness
+exactly 3/2. We have not checked Broersma–Xiong–Yoshimoto (Discrete Math. 307 (2007) 832–838) or Chvátal (Discrete
+Math. 5 (1973) 215–228, known to us only through the surveys). As Remark 9 shows, the absence of an explicit
+statement does not make the existence results new: they follow from BBV's Theorem 6.
 
 ## 8. Machine checks
 

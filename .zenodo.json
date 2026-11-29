@@ -1,14 +1,14 @@
 {
   "title": "Non-Hamiltonian chordal graphs with toughness exactly 3/2 (an answer to MathOverflow 504792)",
   "upload_type": "dataset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "creators": [
     {
       "name": "Kao, Ming-Chih",
       "orcid": "0000-0001-7274-9430"
     }
   ],
-  "description": "MathOverflow question 504792 (Licheng Zhang, 2025) asks whether some chordal graph with toughness exactly 3/2 is non-Hamiltonian; the chordal family of Bauer, Broersma and Veldman (2000) has toughness values (l+3m)/(2m+1), never 3/2. We answer yes: K_3 joined to (X_5 plus K_1), on 34 vertices, and K_3 joined to two copies of X_3, on 39 vertices, are chordal, non-Hamiltonian and have toughness exactly 3/2, where X_m is the Bauer-Broersma-Veldman block. More generally, joining a clique to several copies of X_m gives a chordal non-Hamiltonian graph with toughness exactly t for every rational t in [3/2, 7/4). Bauer, Broersma and Veldman's own family already realises the rationals in (3/2, 7/4) with odd denominator (a consequence of their formula); the values it misses are t = 3/2 and the rationals in (3/2, 7/4) with even denominator, and for these we found no earlier chordal non-Hamiltonian example. Exact values below 3/2 are known in substance and are not claimed: Nikoghosyan (arXiv:1208.5463, Case 3) gives split, hence chordal, graphs for 1 < t < 3/2, and split graphs give t <= 1 easily. The repository contains the note with full proofs, graph6 and edge-list data, and verification code: chordality, toughness (by SAT for every possible number of components, and independently by exhaustive enumeration of all 2^18 and 2^30 vertex subsets of the blocks), and non-Hamiltonicity (by SAT with subtour cuts). The release ships DRAT proofs, checked by drat-trim, for the 24 toughness formulas and the two non-Hamiltonicity formulas of the two examples; certification also derives and checks LRAT proofs for the latter two with lrat-check, and an independent script checks that every clause of those two formulas holds for every Hamiltonian cycle. There is no Lean formalisation in this release. Developed with Claude (Anthropic); automated referee reports are included.",
+  "description": "MathOverflow question 504792 (Licheng Zhang, 2025) asks whether some chordal graph with toughness exactly 3/2 is non-Hamiltonian; the chordal family of Bauer, Broersma and Veldman (2000) has toughness values (l+3m)/(2m+1), never 3/2. We answer yes: K_3 joined to (X_5 plus K_1), on 34 vertices, and K_3 joined to two copies of X_3, on 39 vertices, are chordal, non-Hamiltonian and have toughness exactly 3/2, where X_m is the Bauer-Broersma-Veldman block. More generally, joining a clique to several copies of X_m gives a chordal non-Hamiltonian graph with toughness exactly t for every rational t in [3/2, 7/4). Bauer, Broersma and Veldman's own family already realises the rationals in (3/2, 7/4) with odd denominator (a consequence of their formula); it misses t = 3/2 and the even-denominator values. Version 1.0.1 corrects the novelty claims of v1.0.0: as GitHub user 555tery pointed out (lefttosolve2/open-math-agents PR #103942), existence of all these values, and indeed of chordal non-traceable graphs of every rational toughness in (0, 7/4), follows in a few lines from Theorem 6 of Bauer-Broersma-Veldman (Discrete Appl. Math. 99 (2000); restated as Theorem 3.6 of Broersma, Discrete Math. 251 (2002)) via K_3 joined to two copies of a chordal nontraceable graph H with toughness at least 3/2. No publication states this deduction. Our 34- and 39-vertex graphs are explicit small examples of the same shape, with complete proofs and SAT certificates. Exact values below 3/2 are known in substance and are not claimed: Nikoghosyan (arXiv:1208.5463, Case 3) gives split, hence chordal, graphs for 1 < t < 3/2, and split graphs give t <= 1 easily. The repository contains the note with full proofs, graph6 and edge-list data, and verification code: chordality, toughness (by SAT for every possible number of components, and independently by exhaustive enumeration of all 2^18 and 2^30 vertex subsets of the blocks), and non-Hamiltonicity (by SAT with subtour cuts). The release ships DRAT proofs, checked by drat-trim, for the 24 toughness formulas and the two non-Hamiltonicity formulas of the two examples; certification also derives and checks LRAT proofs for the latter two with lrat-check, and an independent script checks that every clause of those two formulas holds for every Hamiltonian cycle. There is no Lean formalisation in this release. Developed with Claude (Anthropic); automated referee reports are included.",
   "license": "Apache-2.0",
   "keywords": [
     "chordal graphs",
@@ -19,6 +19,11 @@
     "MathOverflow"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24605476",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
     {
       "identifier": "https://mathoverflow.net/questions/504792",
       "relation": "isSupplementTo",
@@ -36,6 +41,11 @@
     },
     {
       "identifier": "10.1007/s00373-006-0649-0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0012-365X(01)00325-9",
       "relation": "references",
       "scheme": "doi"
     }

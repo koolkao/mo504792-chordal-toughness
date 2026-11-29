@@ -6,8 +6,8 @@ authors:
     given-names: Ming-Chih
     orcid: "https://orcid.org/0000-0001-7274-9430"
 type: dataset
-version: 1.0.0
-date-released: 2026-11-27
+version: 1.0.1
+date-released: 2026-11-29
 license: Apache-2.0
 repository-code: "https://github.com/koolkao/mo504792-chordal-toughness"
 keywords: [chordal graphs, toughness, Hamiltonian cycles, SAT, DRAT, MathOverflow]
@@ -21,6 +21,15 @@ references:
     start: 317
     end: 321
     doi: 10.1016/S0166-218X(99)00141-9
+  - type: article
+    title: "On some intriguing problems in hamiltonian graph theory -- a survey"
+    authors: [{family-names: Broersma, given-names: H. J.}]
+    journal: "Discrete Mathematics"
+    volume: 251
+    year: 2002
+    start: 47
+    end: 69
+    doi: 10.1016/S0012-365X(01)00325-9
   - type: article
     title: "Nonhamiltonian graphs with given toughness"
     authors: [{family-names: Nikoghosyan, given-names: Zh. G.}]
